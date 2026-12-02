@@ -11,7 +11,7 @@
     <language>en</language>
     <copyright>Copyright 2026 Pratik Madrecha</copyright>
     <generator>research-engine/publish_rss.py</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 04:04:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:07:47 +0000</lastBuildDate>
     <description>One falsifiable claim about climate technology, tested against the week's evidence, with a confidence number that moves in public when the evidence moves. Mechanism first: what the thing is, how it works, whether it beats the incumbent on cost and performance before any climate argument. Read through a Cambridge and UK lens, with India second. New episode every other day.
 
 AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.</description>
@@ -39,7 +39,58 @@ AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research ass
     <podcast:locked owner="astra.nova.hq@gmail.com">yes</podcast:locked>
     <podcast:updateFrequency rrule="FREQ=DAILY;INTERVAL=2">Every other day</podcast:updateFrequency>
     <podcast:txt purpose="ai-disclosure">AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.</podcast:txt>
-    <pubDate>Mon, 30 Nov 2026 04:03:04 +0000</pubDate>
+    <pubDate>Wed, 02 Dec 2026 18:07:25 +0000</pubDate>
+    <item>
+      <title>UK quantum hardware: raised at home, scaling abroad · 02 Dec</title>
+      <link>https://pratik4321madrecha.github.io/climatepodcast/#astra-070-2026-12-02</link>
+      <guid isPermaLink="false">astra://episode/astra-070-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 18:07:25 +0000</pubDate>
+      <description>AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.
+
+Universal Quantum raised over $100M, but its money funds sites in Singapore, Hamburg, the US and Japan. The chip-to-chip link is published physics (Akhtar et al. - https://arxiv.org/abs/2203.14062); revenue and cross-module fidelity are not. Source: Quantum Insider - https://thequantuminsider.com/2026/10/08/universal-quantum-raises-over-100-million-series-a/.
+
+Chapters:
+00:00 AI disclosure
+00:35 UK deep tech this fortnight: a record quantum round, state money in AI materials, and a grid decision still pending
+03:11 Universal Quantum's chip-to-chip link is published physics; where it gets built is the open question
+04:40 Confidence in the UK quantum commercialisation thesis moves one point, from sixty-eight to sixty-nine percent
+05:54 Closing disclosure
+
+────────────────────────────────────────
+📊 RESOURCES &amp; PARTNERS
+
+⚡ SUBSCRIBE TO ASTRA: Climate Tech &amp; AI Intelligence tested from first principles.
+────────────────────────────────────────
+
+Transcript: https://pratik4321madrecha.github.io/climatepodcast/transcripts/astra-070-2026-12-02.txt</description>
+      <itunes:summary>AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.
+
+Universal Quantum raised over $100M, but its money funds sites in Singapore, Hamburg, the US and Japan. The chip-to-chip link is published physics (Akhtar et al. - https://arxiv.org/abs/2203.14062); revenue and cross-module fidelity are not. Source: Quantum Insider - https://thequantuminsider.com/2026/10/08/universal-quantum-raises-over-100-million-series-a/.
+
+Chapters:
+00:00 AI disclosure
+00:35 UK deep tech this fortnight: a record quantum round, state money in AI materials, and a grid decision still pending
+03:11 Universal Quantum's chip-to-chip link is published physics; where it gets built is the open question
+04:40 Confidence in the UK quantum commercialisation thesis moves one point, from sixty-eight to sixty-nine percent
+05:54 Closing disclosure
+
+────────────────────────────────────────
+📊 RESOURCES &amp; PARTNERS
+
+⚡ SUBSCRIBE TO ASTRA: Climate Tech &amp; AI Intelligence tested from first principles.
+────────────────────────────────────────
+
+Transcript: https://pratik4321madrecha.github.io/climatepodcast/transcripts/astra-070-2026-12-02.txt</itunes:summary>
+      <itunes:subtitle>UK quantum hardware: raised at home, scaling abroad · 02 Dec</itunes:subtitle>
+      <enclosure url="https://pratik4321madrecha.github.io/climatepodcast/episodes/astra-070-2026-12-02.mp3" length="4439329" type="audio/mpeg"/>
+      <itunes:duration>00:06:09</itunes:duration>
+      <itunes:episode>70</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://pratik4321madrecha.github.io/climatepodcast/art/astra-070-2026-12-02.jpg"/>
+      <podcast:transcript url="https://pratik4321madrecha.github.io/climatepodcast/transcripts/astra-070-2026-12-02.txt" type="text/plain"/>
+      <podcast:chapters url="https://pratik4321madrecha.github.io/climatepodcast/chapters/astra-070-2026-12-02.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>Measuring batteries and detectors: two Cambridge spinouts, and the UK deep tech map · 30 Nov</title>
       <link>https://pratik4321madrecha.github.io/climatepodcast/#astra-069-2026-11-30</link>
