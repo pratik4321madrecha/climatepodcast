@@ -11,7 +11,7 @@
     <language>en</language>
     <copyright>Copyright 2026 Pratik Madrecha</copyright>
     <generator>research-engine/publish_rss.py</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 18:18:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:32:07 +0000</lastBuildDate>
     <description>One falsifiable claim about climate technology, tested against the week's evidence, with a confidence number that moves in public when the evidence moves. Mechanism first: what the thing is, how it works, whether it beats the incumbent on cost and performance before any climate argument. Read through a Cambridge and UK lens, with India second. New episode every other day.
 
 AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.</description>
@@ -39,7 +39,64 @@ AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research ass
     <podcast:locked owner="astra.nova.hq@gmail.com">yes</podcast:locked>
     <podcast:updateFrequency rrule="FREQ=DAILY;INTERVAL=2">Every other day</podcast:updateFrequency>
     <podcast:txt purpose="ai-disclosure">AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.</podcast:txt>
-    <pubDate>Wed, 02 Dec 2026 18:07:25 +0000</pubDate>
+    <pubDate>Fri, 04 Dec 2026 11:31:36 +0000</pubDate>
+    <item>
+      <title>Quantum error correction in Cambridge: Riverlane, planqc and Hiverge · 04 Dec</title>
+      <link>https://pratik4321madrecha.github.io/climatepodcast/#astra-071-2026-12-04</link>
+      <guid isPermaLink="false">astra://episode/astra-071-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 11:31:36 +0000</pubDate>
+      <description>AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.
+
+Riverlane's $140M Series D - https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/ (over $1.2B valuation, Planet First Partners lead, twelve named investors) funds real-time quantum error decoding, with company-stated latency under 20 microseconds and no public revenue. German neutral-atom company planqc is opening a UK arm in Cambridge - https://cambridgeindependent.co.uk/business/planqc-setting-up-uk-arm-in-cambridge-9493969/, and Hiverge raised a $40M Series A - https://cambridgeindependent.co.uk/business/hiverge-raises-40m-for-automated-algorithm-discovery-nvidi-9493972/ for AI algorithm discovery. The belief update: confidence that UK quantum value sits in control and software layers holds at 68%, because the capital is real and the revenue is not disclosed.
+
+📖 Read: The Quantum Insider on the Riverlane round - https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/
+📖 Read: Cambridge Atomworks opens its Granta Park site - https://cambridgeindependent.co.uk/business/cambridge-atomworks-opens-granta-park-site-for-odin-micro-nu-9481298/
+📺 Watch: Alán Aspuru-Guzik seminar on self-driving labs - https://www.youtube.com/watch?v=wetuolZEnf8
+
+Chapters:
+00:00 AI disclosure
+00:35 Cambridge Quantum's Week: Riverlane, planqc and Hiverge
+02:56 Riverlane's Round Funds the Layer Under the Qubit, but Not Its Revenue
+04:34 Closing disclosure
+
+────────────────────────────────────────
+📊 RESOURCES &amp; PARTNERS
+
+⚡ SUBSCRIBE TO ASTRA: Climate Tech &amp; AI Intelligence tested from first principles.
+────────────────────────────────────────
+
+Transcript: https://pratik4321madrecha.github.io/climatepodcast/transcripts/astra-071-2026-12-04.txt</description>
+      <itunes:summary>AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.
+
+Riverlane's $140M Series D - https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/ (over $1.2B valuation, Planet First Partners lead, twelve named investors) funds real-time quantum error decoding, with company-stated latency under 20 microseconds and no public revenue. German neutral-atom company planqc is opening a UK arm in Cambridge - https://cambridgeindependent.co.uk/business/planqc-setting-up-uk-arm-in-cambridge-9493969/, and Hiverge raised a $40M Series A - https://cambridgeindependent.co.uk/business/hiverge-raises-40m-for-automated-algorithm-discovery-nvidi-9493972/ for AI algorithm discovery. The belief update: confidence that UK quantum value sits in control and software layers holds at 68%, because the capital is real and the revenue is not disclosed.
+
+📖 Read: The Quantum Insider on the Riverlane round - https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/
+📖 Read: Cambridge Atomworks opens its Granta Park site - https://cambridgeindependent.co.uk/business/cambridge-atomworks-opens-granta-park-site-for-odin-micro-nu-9481298/
+📺 Watch: Alán Aspuru-Guzik seminar on self-driving labs - https://www.youtube.com/watch?v=wetuolZEnf8
+
+Chapters:
+00:00 AI disclosure
+00:35 Cambridge Quantum's Week: Riverlane, planqc and Hiverge
+02:56 Riverlane's Round Funds the Layer Under the Qubit, but Not Its Revenue
+04:34 Closing disclosure
+
+────────────────────────────────────────
+📊 RESOURCES &amp; PARTNERS
+
+⚡ SUBSCRIBE TO ASTRA: Climate Tech &amp; AI Intelligence tested from first principles.
+────────────────────────────────────────
+
+Transcript: https://pratik4321madrecha.github.io/climatepodcast/transcripts/astra-071-2026-12-04.txt</itunes:summary>
+      <itunes:subtitle>Quantum error correction in Cambridge: Riverlane, planqc and Hiverge · 04 Dec</itunes:subtitle>
+      <enclosure url="https://pratik4321madrecha.github.io/climatepodcast/episodes/astra-071-2026-12-04.mp3" length="3482324" type="audio/mpeg"/>
+      <itunes:duration>00:04:50</itunes:duration>
+      <itunes:episode>71</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://pratik4321madrecha.github.io/climatepodcast/art/astra-071-2026-12-04.jpg"/>
+      <podcast:transcript url="https://pratik4321madrecha.github.io/climatepodcast/transcripts/astra-071-2026-12-04.txt" type="text/plain"/>
+      <podcast:chapters url="https://pratik4321madrecha.github.io/climatepodcast/chapters/astra-071-2026-12-04.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>UK quantum hardware: raised at home, scaling abroad · 02 Dec</title>
       <link>https://pratik4321madrecha.github.io/climatepodcast/#astra-070-2026-12-02</link>
