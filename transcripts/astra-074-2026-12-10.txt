@@ -1,0 +1,23 @@
+Astra: Climate Tech, Tested in Public
+
+Nu Quantum inside the UK quantum testbed, Aegiq's 14M contract, and a 100M synthetic-gas raise
+
+AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.
+
+## Nu Quantum, Aegiq and Rivan: the UK ecosystem this week
+Quantum had the week. On the ninth of December, Cambridge Network reported that Nu Quantum is Quantinuum's scale-out technology provider in the first phase of the government's ProQure programme, with Riverlane on error correction. On the sixth, The Quantum Insider reported that Quantinuum was selected to build the UK quantum development platform. Neither report states a contract value.
+In the rest of the UK, Aegiq in South Yorkshire won fourteen million pounds on the fifth of December to build a photonic quantum computer that fits a data-centre rack and runs on telecom wavelengths. The company says contracted revenue is up more than four hundred percent. That is its own claim, and the reports do not split state from private revenue.
+In climate, London's Rivan Industries raised a hundred million dollar Series B on the ninth, led by Ribbit Capital. Rivan makes synthetic natural gas in modular units. Its first one-megawatt system is still in commissioning, and the eighty percent cost advantage is the company's claim. Total funding is one hundred and forty-seven million dollars.
+Edinburgh reported record spinout investment on the second: ninety-three million pounds into staff spinouts and sixty-one million into student startups, across sixty-six new ventures.
+AI for science and materials was quiet. After Hiverge's forty million dollar round on the third of December, no new UK round surfaced that I could verify, so there is nothing to report. The common thread across the other two sectors is the state as the first customer.
+
+## Nu Quantum moves from partner to supplier: confidence 68 to 70 percent
+Confidence in the claim that UK quantum is limited by customer pull and deployable hardware, not lab science or capital, moved from sixty-eight to seventy percent. One fact moved it: Nu Quantum is confirmed as a subcontractor under a prime listed outside the UK. Nothing else changed, and the inquiry closes at depth four with a gap noted.
+The gap is the contract terms. The page that sets out ProQure's intellectual property rules returned an access error, so whether Nu Quantum keeps the rights to its link layer is unknown. If it does, a place inside the prime's testbed is a reference customer, and the verdict weakens.
+The competing evidence is real. ProQure's first-phase cap is fourteen million pounds, and one UK quantum company, OQC, raised two hundred and sixty million pounds privately in June, according to its own release as cited earlier in this research. State testbed money is therefore not the main source of capital. What it supplies is the first customer.
+The test that would overturn the view is simple: Nu Quantum announcing a customer that is not Quantinuum, or Aegiq showing that most of its revenue is private.
+
+## What 99.7 percent link fidelity does and does not tell you
+Scale-out links separate quantum modules with photons so the machine can grow past one chip. Each link must deliver an entangled pair nearly as good as a qubit on the same chip.
+Nu Quantum's own launch material from June 2025 claims up to 99.7 percent entanglement fidelity between remote qubits, three hundred nanoseconds of control latency, and a megahertz attempt rate, for a prototype that links four trapped-ion processors. It was developed under a UK government small business research programme. These are vendor figures with no independent measurement.
+At 99.7 percent, each use of a link adds roughly 0.3 percent error. Scale-out beats scale-up only when the machine gains more qubits than it loses to those errors. The published figures do not let anyone calculate that threshold, and I do not have the number. That is the open question for the next session.
