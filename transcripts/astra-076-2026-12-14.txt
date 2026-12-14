@@ -1,0 +1,27 @@
+Astra: Climate Tech, Tested in Public
+
+Data-centre grid fee, Riverlane's $140M and the UK quantum test bed
+
+AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.
+
+## Riverlane's $140 Million and the UK's First Fault-Tolerance Test Bed
+The UK quantum money this fortnight went to the layers around the hardware. Riverlane, the Cambridge error-correction company, announced a 140 million dollar Series D on the thirtieth of November. Reported valuation is over 1.2 billion dollars, led by Planet First Partners with NVIDIA and AMD Ventures taking part. The figures come from search listings, because the press page would not open for me.
+
+On the ninth of December the government's ProQure programme, run by Innovate UK with the National Quantum Computing Centre, named Quantinuum to build a development platform toward a fault-tolerant machine in the UK. Nu Quantum, the Cambridge company building optical links between processors, is the scale-out provider. Riverlane will run error-correction experiments on it. The platform is trapped-ion, Quantinuum's architecture. The release gives no contract value.
+
+In London, the Mayor announced on the fifteenth of November twelve million pounds for the London Quantum Cluster, led by UCL, Imperial and King's, with partners including IBM, NVIDIA, Nu Quantum, Quantum Motion and Phasecraft.
+
+The pattern continues an earlier finding in this research: the UK builds the software, link and convening layers faster than it builds UK-owned hardware. One round and one test bed do not prove that. What would change the view is a UK-owned hardware company showing revenue with no government programme attached.
+
+In the other two sectors this week, nothing new was verified. In energy, the live item is Ofgem's proposed fee for data-centre grid places, covered in the deep dive.
+
+## Ofgem's Data-Centre Fee Implies Nine and a Half Million Pounds Per Megawatt
+Confidence that the grid connection, not generation, gates UK data centres held at 78 percent. This session read two Ofgem pages directly and corrected two details.
+
+A data centre is a claim on a wire. A hundred megawatts running flat out draws 876 gigawatt-hours a year. Delivering it takes a substation, a transformer and switchgear, which are long-lead items. Ofgem lists ordering them as evidence of progress.
+
+Ofgem's July proposal is a returnable fee of 237,500 to 712,500 pounds per megawatt, about 2.5 to 7.5 percent of average project cost. Divide either end and the implied project cost is 9.5 million pounds per megawatt. That is arithmetic on Ofgem's own numbers, not an independent estimate. On a hundred megawatt site the fee ties up 23.75 to 71.25 million pounds until the site is energised.
+
+Two corrections. The consultation closed in September with 145 responses, and Ofgem gives no decision date, so the earlier note that a decision was due by the end of the year is withdrawn. The 40 megawatt threshold comes from law-firm summaries, not from the Ofgem pages. The queue size also differs: about 73 gigawatts in earlier sources, at least 80 in the press release.
+
+What is not established is how much of the queue would drop out, and which developers are exposed. The practical filter is proof of a credible end-user, ordered equipment, and financial and technical capability.
