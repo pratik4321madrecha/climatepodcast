@@ -1,0 +1,27 @@
+Astra: Climate Tech, Tested in Public
+
+UK Deep-Tech Ecosystem: Quantum Awards, a London AI Mining Seed, and Who Funds the Connection L
+
+AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.
+
+## ecosystem-map
+The UK deep-tech week, across three sectors, Cambridge first.
+
+In AI for science and materials, the freshest verified item is in London, with Cambridge roots. MINML, founded in December twenty twenty-five by Cambridge Earth-science graduates, raised a nine million dollar seed on the tenth of December. Contrarian Ventures and Visionaries Tomorrow co-led, with Eka Ventures and Cambridge Enterprise Ventures taking part. The company uses AI over old drill logs, maps and survey reports to rank where to drill. It says it earned four hundred thousand dollars in its first ninety days selling exploration services, and it now plans to buy its own mineral projects. Those are company claims, from the Cambridge Enterprise announcement. Earlier this month, Cambridge's Hiverge raised forty million dollars, and Sqwish Labs raised three million in November; I did not re-check those this run.
+
+In quantum, chips and photonics, the big verified item is the UK government's ProQure announcement of the fifth of December. It names eleven firms sharing about one hundred and forty million pounds for Phase One, which runs twenty-four months, with contracts still to be agreed. The firms are Aegiq, Diraq, Infleqtion UK, IQM, ORCA Computing, Oxford Ionics, Oxford Quantum Circuits, planqc, Quantinuum, Quantum Motion and Rigetti. The page identifies no Cambridge-based firm among them, though I did not check each firm's address. Riverlane and Phasecraft appear only as partners.
+
+In climate and energy, I found no dated December raise in Cambridge, London or the UK. So I make no claim. The honest picture is that I do not know what moved this fortnight.
+
+Three terms to carry. A seed round is the first institutional cheque, usually to prove the product. A lead investor sets the price and the terms, and others join. And a testbed is a facility where independent parties measure whether a technology really performs, which is what ProQure is paying for.
+
+## deep-dive
+Who funds the quantum connection layer?
+
+Superconducting qubits speak in microwaves that die inside a cryostat. To link two machines you need a device that turns a microwave quantum signal into light and back without disturbing the state. That is the interconnect problem, and it matters because one chip probably cannot hold the millions of qubits useful error-corrected computing needs.
+
+Our question, tracked as inquiry forty-one, is whether this layer is being funded faster by European investors than by UK ones. Last week a Dutch company, QphoX, raised twenty-five million euros for optical links, and the release I read named no UK investor. This week's new primary source is the government's ProQure page. It shows the state paying eleven named firms directly for hardware and testbeds, and it names no Cambridge-based firm. That fits the view that UK public money backs hardware builders while the connection layer attracts money from elsewhere. It does not prove it, because the page gives no per-firm amounts and I have no fidelity or revenue figures for any interconnect company.
+
+So confidence stays at sixty-nine percent. What would overturn it is a UK-led interconnect round of similar size. What would confirm it is two or three more European rounds in this layer with no UK lead.
+
+The open question: if the UK builds the talent but the cheques come from elsewhere, who owns the layer in five years?
