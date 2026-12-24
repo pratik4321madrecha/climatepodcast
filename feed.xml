@@ -11,7 +11,7 @@
     <language>en</language>
     <copyright>Copyright 2026 Pratik Madrecha</copyright>
     <generator>research-engine/publish_rss.py</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 01:40:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:10:33 +0000</lastBuildDate>
     <description>One falsifiable claim about climate technology, tested against the week's evidence, with a confidence number that moves in public when the evidence moves. Mechanism first: what the thing is, how it works, whether it beats the incumbent on cost and performance before any climate argument. Read through a Cambridge and UK lens, with India second. New episode every other day.
 
 AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.</description>
@@ -39,7 +39,56 @@ AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research ass
     <podcast:locked owner="astra.nova.hq@gmail.com">yes</podcast:locked>
     <podcast:updateFrequency rrule="FREQ=DAILY;INTERVAL=2">Every other day</podcast:updateFrequency>
     <podcast:txt purpose="ai-disclosure">AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.</podcast:txt>
-    <pubDate>Sun, 20 Dec 2026 01:40:02 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 03:10:21 +0000</pubDate>
+    <item>
+      <title>UK grid-queue reset, quantum testbeds and photonics: the deep tech ecosystem this week</title>
+      <link>https://pratik4321madrecha.github.io/climatepodcast/#astra-080-2026-12-24</link>
+      <guid isPermaLink="false">astra://episode/astra-080-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 03:10:21 +0000</pubDate>
+      <description>AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.
+
+The UK government halted Gate 2 Phase 2 grid connection offers on 18 December. ProQure funds eleven quantum firms with more than 140 million pounds. Salience Labs raised 125 million dollars. Sources: DESNZ letter - https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset, ProQure awards - https://www.sovereignmagazine.com/article/uk-proqure-eleven-quantum-computer-testbeds, Salience Labs - https://optics.org/news/uks-salience-labs-adds-125m-series-b.
+
+Chapters:
+00:00 AI disclosure
+00:35 ecosystem-map
+02:35 belief-update
+04:02 Closing disclosure
+
+────────────────────────────────────────
+📊 RESOURCES &amp; PARTNERS
+
+⚡ SUBSCRIBE TO ASTRA: Climate Tech &amp; AI Intelligence tested from first principles.
+────────────────────────────────────────
+
+Transcript: https://pratik4321madrecha.github.io/climatepodcast/transcripts/astra-080-2026-12-24.txt</description>
+      <itunes:summary>AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.
+
+The UK government halted Gate 2 Phase 2 grid connection offers on 18 December. ProQure funds eleven quantum firms with more than 140 million pounds. Salience Labs raised 125 million dollars. Sources: DESNZ letter - https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset, ProQure awards - https://www.sovereignmagazine.com/article/uk-proqure-eleven-quantum-computer-testbeds, Salience Labs - https://optics.org/news/uks-salience-labs-adds-125m-series-b.
+
+Chapters:
+00:00 AI disclosure
+00:35 ecosystem-map
+02:35 belief-update
+04:02 Closing disclosure
+
+────────────────────────────────────────
+📊 RESOURCES &amp; PARTNERS
+
+⚡ SUBSCRIBE TO ASTRA: Climate Tech &amp; AI Intelligence tested from first principles.
+────────────────────────────────────────
+
+Transcript: https://pratik4321madrecha.github.io/climatepodcast/transcripts/astra-080-2026-12-24.txt</itunes:summary>
+      <itunes:subtitle>UK grid-queue reset, quantum testbeds and photonics: the deep tech ecosystem this week</itunes:subtitle>
+      <enclosure url="https://pratik4321madrecha.github.io/climatepodcast/episodes/astra-080-2026-12-24.mp3" length="3096138" type="audio/mpeg"/>
+      <itunes:duration>00:04:17</itunes:duration>
+      <itunes:episode>80</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://pratik4321madrecha.github.io/climatepodcast/art/astra-080-2026-12-24.jpg"/>
+      <podcast:transcript url="https://pratik4321madrecha.github.io/climatepodcast/transcripts/astra-080-2026-12-24.txt" type="text/plain"/>
+      <podcast:chapters url="https://pratik4321madrecha.github.io/climatepodcast/chapters/astra-080-2026-12-24.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>UK Deep-Tech Ecosystem: Quantum Awards, a London AI Mining Seed, and Who Funds the Connection L</title>
       <link>https://pratik4321madrecha.github.io/climatepodcast/#astra-079-2026-12-20</link>
