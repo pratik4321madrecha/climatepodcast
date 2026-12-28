@@ -11,7 +11,7 @@
     <language>en</language>
     <copyright>Copyright 2026 Pratik Madrecha</copyright>
     <generator>research-engine/publish_rss.py</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 03:10:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:40:55 +0000</lastBuildDate>
     <description>One falsifiable claim about climate technology, tested against the week's evidence, with a confidence number that moves in public when the evidence moves. Mechanism first: what the thing is, how it works, whether it beats the incumbent on cost and performance before any climate argument. Read through a Cambridge and UK lens, with India second. New episode every other day.
 
 AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.</description>
@@ -39,7 +39,56 @@ AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research ass
     <podcast:locked owner="astra.nova.hq@gmail.com">yes</podcast:locked>
     <podcast:updateFrequency rrule="FREQ=DAILY;INTERVAL=2">Every other day</podcast:updateFrequency>
     <podcast:txt purpose="ai-disclosure">AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.</podcast:txt>
-    <pubDate>Thu, 24 Dec 2026 03:10:21 +0000</pubDate>
+    <pubDate>Mon, 28 Dec 2026 02:40:41 +0000</pubDate>
+    <item>
+      <title>Riverlane's $140M error-correction round and December's UK deep-tech rounds · 28 Dec</title>
+      <link>https://pratik4321madrecha.github.io/climatepodcast/#astra-081-2026-12-28</link>
+      <guid isPermaLink="false">astra://episode/astra-081-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 02:40:41 +0000</pubDate>
+      <description>AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.
+
+Riverlane's $140M Series D (30 Nov 2026; Tech Funding News, The Quantum Insider), ORCA, Rivan and MINML rounds from UK Tech news and BusinessCloud. Speed claims are company claims; no independent benchmark. Nothing UK deep-tech found dated after 21 Dec.
+
+Chapters:
+00:00 AI disclosure
+00:35 Riverlane's 140 Million Dollar Bet on Quantum Error Correction
+02:33 Is Quantum Error Correction a Standalone Layer?
+03:18 Closing disclosure
+
+────────────────────────────────────────
+📊 RESOURCES &amp; PARTNERS
+
+⚡ SUBSCRIBE TO ASTRA: Climate Tech &amp; AI Intelligence tested from first principles.
+────────────────────────────────────────
+
+Transcript: https://pratik4321madrecha.github.io/climatepodcast/transcripts/astra-081-2026-12-28.txt</description>
+      <itunes:summary>AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.
+
+Riverlane's $140M Series D (30 Nov 2026; Tech Funding News, The Quantum Insider), ORCA, Rivan and MINML rounds from UK Tech news and BusinessCloud. Speed claims are company claims; no independent benchmark. Nothing UK deep-tech found dated after 21 Dec.
+
+Chapters:
+00:00 AI disclosure
+00:35 Riverlane's 140 Million Dollar Bet on Quantum Error Correction
+02:33 Is Quantum Error Correction a Standalone Layer?
+03:18 Closing disclosure
+
+────────────────────────────────────────
+📊 RESOURCES &amp; PARTNERS
+
+⚡ SUBSCRIBE TO ASTRA: Climate Tech &amp; AI Intelligence tested from first principles.
+────────────────────────────────────────
+
+Transcript: https://pratik4321madrecha.github.io/climatepodcast/transcripts/astra-081-2026-12-28.txt</itunes:summary>
+      <itunes:subtitle>Riverlane's $140M error-correction round and December's UK deep-tech rounds · 28 Dec</itunes:subtitle>
+      <enclosure url="https://pratik4321madrecha.github.io/climatepodcast/episodes/astra-081-2026-12-28.mp3" length="2562298" type="audio/mpeg"/>
+      <itunes:duration>00:03:33</itunes:duration>
+      <itunes:episode>81</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://pratik4321madrecha.github.io/climatepodcast/art/astra-081-2026-12-28.jpg"/>
+      <podcast:transcript url="https://pratik4321madrecha.github.io/climatepodcast/transcripts/astra-081-2026-12-28.txt" type="text/plain"/>
+      <podcast:chapters url="https://pratik4321madrecha.github.io/climatepodcast/chapters/astra-081-2026-12-28.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>UK grid-queue reset, quantum testbeds and photonics: the deep tech ecosystem this week</title>
       <link>https://pratik4321madrecha.github.io/climatepodcast/#astra-080-2026-12-24</link>

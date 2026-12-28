@@ -1,0 +1,21 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "AI disclosure"
+  },
+  {
+   "startTime": 35.64,
+   "title": "Riverlane's 140 Million Dollar Bet on Quantum Error Correction"
+  },
+  {
+   "startTime": 153.288,
+   "title": "Is Quantum Error Correction a Standalone Layer?"
+  },
+  {
+   "startTime": 198.312,
+   "title": "Closing disclosure"
+  }
+ ]
+}
