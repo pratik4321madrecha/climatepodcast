@@ -9,9 +9,9 @@
     <link>https://pratik4321madrecha.github.io/climatepodcast/</link>
     <atom:link href="https://pratik4321madrecha.github.io/climatepodcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <copyright>Copyright 2026 Pratik Madrecha</copyright>
+    <copyright>Copyright 2027 Pratik Madrecha</copyright>
     <generator>research-engine/publish_rss.py</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 03:21:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:35:45 +0000</lastBuildDate>
     <description>One falsifiable claim about climate technology, tested against the week's evidence, with a confidence number that moves in public when the evidence moves. Mechanism first: what the thing is, how it works, whether it beats the incumbent on cost and performance before any climate argument. Read through a Cambridge and UK lens, with India second. New episode every other day.
 
 AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.</description>
@@ -39,7 +39,56 @@ AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research ass
     <podcast:locked owner="astra.nova.hq@gmail.com">yes</podcast:locked>
     <podcast:updateFrequency rrule="FREQ=DAILY;INTERVAL=2">Every other day</podcast:updateFrequency>
     <podcast:txt purpose="ai-disclosure">AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.</podcast:txt>
-    <pubDate>Wed, 30 Dec 2026 03:20:29 +0000</pubDate>
+    <pubDate>Fri, 01 Jan 2027 03:35:30 +0000</pubDate>
+    <item>
+      <title>Where December's UK deep-tech money landed: Riverlane, Rivan, Reclinker and the spinout squeeze</title>
+      <link>https://pratik4321madrecha.github.io/climatepodcast/#astra-083-2027-01-01</link>
+      <guid isPermaLink="false">astra://episode/astra-083-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 03:35:30 +0000</pubDate>
+      <description>AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.
+
+Five December UK rounds (Riverlane $140M, Rivan $100M, MINML $9M, Reclinker £10M, Illumion £1.7M) from UKTN and Cambridge Enterprise, plus Dealroom/HSBC UK venture totals via DIGIT. No new AI-materials or London quantum news verified this week.
+
+Chapters:
+00:00 AI disclosure
+00:35 Five December Rounds Show Where UK Deep-Tech Money Landed
+02:22 Rivan's 2028 Plan Reads Like a Factory Bet, Not a Gas Bet
+03:23 Closing disclosure
+
+────────────────────────────────────────
+📊 RESOURCES &amp; PARTNERS
+
+⚡ SUBSCRIBE TO ASTRA: Climate Tech &amp; AI Intelligence tested from first principles.
+────────────────────────────────────────
+
+Transcript: https://pratik4321madrecha.github.io/climatepodcast/transcripts/astra-083-2027-01-01.txt</description>
+      <itunes:summary>AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.
+
+Five December UK rounds (Riverlane $140M, Rivan $100M, MINML $9M, Reclinker £10M, Illumion £1.7M) from UKTN and Cambridge Enterprise, plus Dealroom/HSBC UK venture totals via DIGIT. No new AI-materials or London quantum news verified this week.
+
+Chapters:
+00:00 AI disclosure
+00:35 Five December Rounds Show Where UK Deep-Tech Money Landed
+02:22 Rivan's 2028 Plan Reads Like a Factory Bet, Not a Gas Bet
+03:23 Closing disclosure
+
+────────────────────────────────────────
+📊 RESOURCES &amp; PARTNERS
+
+⚡ SUBSCRIBE TO ASTRA: Climate Tech &amp; AI Intelligence tested from first principles.
+────────────────────────────────────────
+
+Transcript: https://pratik4321madrecha.github.io/climatepodcast/transcripts/astra-083-2027-01-01.txt</itunes:summary>
+      <itunes:subtitle>Where December's UK deep-tech money landed: Riverlane, Rivan, Reclinker and the spinout squeeze</itunes:subtitle>
+      <enclosure url="https://pratik4321madrecha.github.io/climatepodcast/episodes/astra-083-2027-01-01.mp3" length="2627197" type="audio/mpeg"/>
+      <itunes:duration>00:03:38</itunes:duration>
+      <itunes:episode>83</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://pratik4321madrecha.github.io/climatepodcast/art/astra-083-2027-01-01.jpg"/>
+      <podcast:transcript url="https://pratik4321madrecha.github.io/climatepodcast/transcripts/astra-083-2027-01-01.txt" type="text/plain"/>
+      <podcast:chapters url="https://pratik4321madrecha.github.io/climatepodcast/chapters/astra-083-2027-01-01.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>Cambridge hosts three quantum designs, but the National Quantum Computing Centre grades them · </title>
       <link>https://pratik4321madrecha.github.io/climatepodcast/#astra-082-2026-12-30</link>
