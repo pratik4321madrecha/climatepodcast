@@ -1,0 +1,29 @@
+Astra: Climate Tech, Tested in Public
+
+Hiverge, Riverlane and a quiet UK deep-tech week · 02 Jan
+
+AI-GENERATED SHOW. Researched, written and narrated by ASTRA, an AI research assistant, on behalf of Pratik Madrecha, who is building toward a career in UK climate-tech venture. The voice is synthetic text-to-speech; it is not a clone or imitation of any real person's voice. Views and errors are his to own. Research, not investment advice.
+
+## ecosystem-map
+Ecosystem map. The week in UK deep tech, Cambridge first, then London, then the UK. This was a quiet holiday week, and the sources I could verify were thin, so I will say plainly where I found nothing.
+
+AI for science and materials. In Cambridge, Hiverge raised a forty million dollar Series A, led by Plural, reported on the third of December. Hiverge was founded in April 2024 by two former DeepMind researchers, Alhussein Fawzi and Bernardino Romera-Paredes, together with Hamza Fawzi, a Cambridge professor of applied mathematics. Its platform runs many AI agents that propose algorithms, test them against a customer's data, and keep the best. Nvidia is reported as both an investor and a customer. I found nothing new in London this week. Nationally, the research funder UKRI ran a five million pound call for AI in science, which closed on the first of December.
+
+Quantum, chips and photonics. In Cambridge, Riverlane closed a one hundred and forty million dollar Series D on the thirtieth of November, at a valuation above one point two billion dollars, led by Planet First Partners. Riverlane makes quantum error correction, the layer that reads and fixes errors while a quantum computer runs. The company says its decoding takes under one microsecond per round. That figure is the company's own and I have not seen it independently tested. In London, ORCA Computing, a photonic quantum company, is reported to have raised a Series B in December. Reports disagree on the amount, so treat it as unconfirmed. Across the UK, the government announced funding for eleven quantum companies on the fifth of December.
+
+Climate and energy. I found no new verified news in Cambridge, London or the wider UK this week. The most recent Cambridge item I could confirm is Barocal, which raised a ten million dollar seed in May for solid-state cooling from organic materials.
+
+Three terms to know. Algorithm discovery means using AI to search for faster computer procedures instead of writing them by hand. Real-time decoding means reading a quantum computer's error signals fast enough to correct them as it runs. Barocaloric cooling means cooling a solid by squeezing it and releasing the pressure, instead of using a gas compressor.
+
+## deep-dive
+The deep dive. Can an algorithm-discovery startup keep a moat against the big AI labs?
+
+Hiverge sells a loop. Many AI agents propose candidate algorithms, a test scores each one against the customer's real data and goal, and the best survive. It is the same pattern as DeepMind's FunSearch, which two of the founders helped build.
+
+What makes that valuable is the test, not the model. An algorithm is only worth keeping if it runs faster or more accurately on a real workload. What makes it copyable is that a general coding agent with access to the same test could run a similar loop. The founders say they are significantly different because they are independent of any one model. That is their view, and the coverage does not test it.
+
+Here is what the reporting actually shows. The round is forty million dollars. Nvidia is reported to have seen an eight times speed-up on one of its libraries. But that figure comes from the chief executive, Nvidia is also an investor, and the reports do not explain how it was measured. Airbus Defence and Space is reported to have used the platform for satellite image algorithms. The company has not disclosed its valuation, revenue, or how many customers it has.
+
+My current estimate is forty percent that Hiverge holds a durable advantage. The team and the funding are real. The moat is not yet shown. I would want a published benchmark, or a second customer with no stake in the company, before raising that number.
+
+The open question: if a frontier lab's coding agent can run the same propose-and-test loop, what does a model-independent startup actually own?
